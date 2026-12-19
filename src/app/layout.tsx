@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   applicationName: "Keuangan Alfi",
   icons: {
     icon: `${basePath}/icon.png`,
-    apple: `${basePath}/icon.png`,
+    apple: `${basePath}/apple-icon.png`,
   },
 };
 
